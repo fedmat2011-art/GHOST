@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GHOST — Paranormal Investigation</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #050608;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+}
+main { width: 100%; max-width: 430px; }
+.logo {
+  color: #e8e8e8;
+  font-size: 64px;
+  letter-spacing: 13px;
+  font-weight: 900;
+  text-shadow: 0 0 25px #777;
+}
+.subtitle {
+  color: #888;
+  letter-spacing: 5px;
+  font-size: 11px;
+  margin-top: 12px;
+}
+.line {
+  width: 65px;
+  height: 2px;
+  background: #8d1717;
+  margin: 35px auto;
+}
+.description {
+  color: #aaa;
+  line-height: 1.8;
+  font-size: 14px;
+}
+button {
+  width: 100%;
+  padding: 17px;
+  margin-top: 30px;
+  background: #851717;
+  border: 1px solid #b52a2a;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 4px;
+  cursor: pointer;
+}
+button:active { background: #bd2424; }
+#mission {
+  display: none;
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #383838;
+  background: #101114;
+  line-height: 1.7;
+}
+footer {
+  margin-top: 55px;
+  color: #555;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">GHOST</div>
+  <div class="subtitle">PARANORMAL INVESTIGATION</div>
+  <div class="line"></div>
+  <p class="description">
+    Некоторые тайны лучше оставить нераскрытыми.<br>
+    Но ты уже здесь.
+  </p>
+  <button onclick="startGame()">НАЧАТЬ РАССЛЕДОВАНИЕ</button>
+  <section id="mission">
+    <h2>ДЕЛО №001</h2>
+    <p>Заброшенный дом.</p>
+    <p>Каждую ночь из подвала доносится детский голос.</p>
+    <p>Последний исследователь так и не вернулся.</p>
+    <p><b>Ты готов узнать, что там живёт?</b></p>
+  </section>
+  <footer>GHOST PROJECT · 2026</footer>
+</main>
+<script>
+function startGame() {
+  document.getElementById("mission").style.display = "block";
+}
+</script>
+</body>
+</html>
